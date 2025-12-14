@@ -1,0 +1,5 @@
+{
+  "name": "Mijn Devnet Token",
+  "symbol": "DEV",
+  "description": "Test SPL token op devnet"
+}
